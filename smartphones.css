@@ -1,0 +1,43 @@
+body {
+    overflow: none;
+}
+
+#secondPage {
+    width: 350px;
+}
+
+#thirdPage {
+    width: 350px;
+}
+
+#dataEntryForm {
+    width: 350px;
+}
+
+#options {
+    width: 350px;
+}
+
+#logIn-page {
+    width: 350px;
+}
+
+#email {
+    width: 350px;
+}
+
+#password {
+    width: 350px;
+}
+
+#fourthPage {
+    width: 350px;
+}
+
+.fifthPageClass {
+    width: 350px;
+}
+
+.mutualClass {
+    width: 350px;
+}

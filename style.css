@@ -1,0 +1,418 @@
+html {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+
+ul {
+    list-style: none;
+}
+
+/* navbar area */
+#navbar {
+    display: flex;
+    background-color: #703b09;
+    color: white;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px 30px;
+    top: 0;
+    position: xed;
+    width: 94%;
+    z-index: 9;
+    height: 55px;
+}
+
+#logo {
+    height: 40px;
+    width: 50px;
+    background-color: white;
+    padding: 5px;
+    margin: 10px;
+    border-radius: 5px;
+}
+
+#logoimg {
+    height: 100%;
+    width: 100%;
+
+}
+
+#rightside {
+    display: flex;
+
+}
+
+#navBtn1 {
+    color: white;
+    height: 55px;
+    width: 120px;
+    border: none;
+    background-color: transparent;
+}
+
+#navBtn2 {
+    display: none;
+    color: white;
+    height: 55px;
+    width: 120px;
+    border: none;
+    background-color: transparent;
+}
+
+#navBtn4 {
+    display: none;
+    color: white;
+    height: 55px;
+    width: 120px;
+    border: none;
+    background-color: transparent;
+}
+
+.navBtnStyling {
+    background-color: #8f5c2c !important;
+    border-bottom: solid 5px rgb(45, 119, 247) !important;
+}
+
+#navBtn3 {
+    color: white;
+    width: 120px;
+    height: 55px;
+    border: none;
+    background-color: transparent;
+}
+
+/* burger area  */
+
+#burgermade {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    height: 450px;
+    gap: 5px;
+    margin-top: 50px;
+    /* overflow: auto; */
+
+}
+
+#upperBun {
+
+    background: linear-gradient(to bottom, #c35e22, #dd7733);
+    height: 100px;
+    width: 400px;
+    border-top-left-radius: 70px;
+    border-top-right-radius: 70px;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+.lettuceStyle {
+    height: 30px;
+    width: 395px;
+    background: linear-gradient(to bottom, #2b9121, #73bc42);
+    border-radius: 30px;
+    margin: 5px;
+}
+
+.BaconStyle {
+    height: 10px;
+    width: 395px;
+    background-color: #bf3f1a;
+    margin: 5px;
+}
+
+.CheeseStyle {
+    height: 15px;
+    width: 400px;
+    background-color: #e5c513;
+    border-radius: 30px;
+    margin: 5px;
+}
+
+.MeatStyle {
+    height: 30px;
+    width: 395px;
+    background-color: #793307;
+    border-radius: 30px;
+    margin: 5px;
+}
+
+#middleText {
+    width: 400px;
+}
+
+.TextMessage {
+    font-size: 1.25rem;
+    text-align: center;
+    font-weight: bolder;
+}
+
+#text {
+    font-size: 1.25rem;
+    text-align: center;
+}
+
+#lowerBun {
+    background: linear-gradient(to top, #c35e22, #dd7733);
+    height: 70px;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    border-bottom-left-radius: 50px;
+    border-bottom-right-radius: 50px;
+    width: 400px;
+}
+
+#sesame1 {
+    height: 13px;
+    width: 43px;
+    background-color: white;
+    border-radius: 45%;
+    transform: rotate(40deg);
+    position: relative;
+    bottom: 5px;
+    left: 15px;
+
+}
+
+#sesame2 {
+    height: 13px;
+    width: 43px;
+    background-color: white;
+    border-radius: 45%;
+    transform: rotate(10deg);
+    position: relative;
+    top: 5px;
+    left: 20px;
+
+}
+
+#sesame3 {
+    height: 13px;
+    width: 43px;
+    background-color: white;
+    border-radius: 45%;
+    transform: rotate(40deg);
+    position: relative;
+    bottom: 6px;
+    left: 15px;
+
+}
+
+#sesame4 {
+    height: 13px;
+    width: 43px;
+    background-color: white;
+    border-radius: 45%;
+    transform: rotate(10deg);
+    position: relative;
+    bottom: 1px;
+    right: 5px;
+
+}
+
+#sesame5 {
+    height: 13px;
+    width: 43px;
+    background-color: white;
+    border-radius: 45%;
+    transform: rotate(40deg);
+    position: relative;
+    bottom: 6px;
+    right: 10px;
+
+}
+
+#bottombar {
+    background-color: #cf8f2e;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+#table {
+    padding: 5px;
+}
+
+.lessBtn {
+    color: #e8e8e8;
+    border: none;
+    padding: 10px 30px;
+    margin: 5px;
+    background-color: #979696;
+}
+
+.MoreBtn {
+    background-color: #7f592a;
+    border: none;
+    padding: 10px 30px;
+    margin: 5px;
+    color: white;
+}
+
+#signUpBtn {
+    display: none;
+    font-size: 1.5rem;
+    height: 70px;
+    padding: 10px;
+    background-color: #c7c6c6;
+    border: none;
+    color: #979595;
+}
+
+#Ordersbtn {
+    font-size: 1.5rem;
+    height: 70px;
+    padding: 10px;
+    background-color: #c7c6c6;
+    border: none;
+    color: #979595;
+
+}
+
+#secondPage {
+    display: none;
+    height: 400px;
+    margin-top: 100px;
+}
+
+#thirdPage {
+    display: none !important;
+    border: solid 1px gray;
+    width: 450px;
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    padding: 15px;
+    margin-top: 100px;
+}
+
+
+#dataEntryForm {
+    border: solid 1px gray;
+    width: 450px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    padding: 15px;
+}
+
+#options {
+    width: 450px;
+    padding: 8px;
+    margin: 5px;
+}
+
+.mutualClass {
+    width: 430px;
+    padding: 8px;
+    margin: 10px;
+}
+
+.mutualGreenBtnClass {
+    border: none;
+    color: green;
+    font-weight: bold;
+    background-color: transparent;
+    text-transform: uppercase;
+    padding: 5px;
+    margin-top: 30px;
+}
+
+.mutualMaroonBtnClass {
+    border: none;
+    color: maroon;
+    font-weight: bolder !important;
+    background-color: transparent;
+    padding: 5px;
+    margin: 10px;
+}
+
+#logIn-page {
+    border: solid 1px gray;
+    width: 450px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    padding: 15px;
+}
+
+#email {
+    width: 430px;
+    padding: 5px;
+    margin: 5px;
+}
+
+#password {
+    width: 430px;
+    padding: 5px;
+    margin: 5px;
+}
+
+
+#fourthPage {
+    display: none;
+    height: 400px;
+    margin-top: 100px;
+}
+
+
+
+#OrderSummaryList {
+    list-style: disc !important;
+}
+
+.fifthPageClass {
+    border: solid 1px gray;
+    margin-top: 50px;
+    padding: 10px;
+   width: 1000px;
+
+}
+
+.receiptListClass {
+
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+    text-align: left;
+    justify-content: left;
+}
+
+.mutualClassOfReceipt {
+    border: solid 1px gray;
+    margin: 5px 10px;
+    padding: 5px 10px;
+}
+
+.IngredientsClass {
+    margin: 5px 10px;
+    padding: 5px 10px;
+}
+
+.finalPriceReceitClass {
+    text-align: center;
+    margin: 5px 10px;
+    padding: 5px 10px;
+
+}
+.hidden{
+    display: none;
+}

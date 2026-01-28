@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Burger Builder </title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="smartphones.css" media="screen and (min-width:300px) and (max-width:500px)">
+</head>
+
+<body>
+    <nav id="navbar">
+        <div id="logo"><img src="./burger-logo.b8503d26.png" alt="" id="logoimg"></div>
+        <ul id="rightside">
+            <li id="li1"><button id="navBtn1" class="navBtnStyling" onmouseenter="addStylingToBtn1()"
+                    onmouseleave="removeStylingToBtn1()" onclick="hidePage23()">Burger Builder</button></li>
+            <li id="li2"><button id="navBtn2" class="navBtnStyling" onmouseenter="addStylingToBtn2()"
+                    onmouseleave="removeStylingToBtn2()" onclick="displayPage5()">Orders</button>
+            <li id="li3"><button id="navBtn3" onmouseenter="addStylingToBtn3()" onmouseleave="removeStylingToBtn3()"
+                    onclick="hidePage1b3()">Login</button></li>
+            <li id="li4"><button id="navBtn4" onmouseenter="addStylingToBtn4()" onmouseleave="removeStylingToBtn4()"
+                    onclick="hidePage23(), hidePagebtns() ">Logout</button></li>
+        </ul>
+    </nav>
+    <center>
+        <section id="burgermade">
+            <div id="upperBun">
+                <span id="sesame1"></span>
+                <span id="sesame2"></span>
+                <span id="sesame3"></span>
+                <span id="sesame4"></span>
+                <span id="sesame5"></span>
+            </div>
+            <div id="middleText">
+                <p id="text"><b>
+                        No Ingredients Added
+                    </b></p>
+            </div>
+            <div id="lowerBun">
+
+            </div>
+        </section>
+    </center>
+    <section id="firstPage">
+
+
+        <section id="bottombar">
+            <span id="price">Current price: <b>$3.00</b></span>
+            <table id="table">
+                <tr>
+                    <td><b>Lettuce</b></td>
+                    <td><button class="lessBtn" id="lessBtnLettuce" onclick="addLessLettuce()">Less</button></td>
+                    <td><button class="MoreBtn" id="moreBtnLettuce" onclick="addMoreLettuce()">More</button></td>
+                </tr>
+                <tr>
+                    <td><b>Bacon</b></td>
+                    <td><button class="lessBtn" id="lessBtnBacon" onclick="addLessBacon()">Less</button></td>
+                    <td><button class="MoreBtn" id="moreBtnBacon" onclick="addMoreBacon()">More</button></td>
+                </tr>
+                <tr>
+                    <td><b>Cheese</b></td>
+                    <td><button class="lessBtn" id="lessBtnCheese" onclick="addLessCheese()">Less</button></td>
+                    <td><button class="MoreBtn" id="moreBtnCheese" onclick="addMoreCheese()">More</button></td>
+                </tr>
+                <tr>
+                    <td><b>Meat</b></td>
+                    <td><button class="lessBtn" id="lessBtnMeat" onclick="addLessMeat()">Less</button></td>
+                    <td><button class="MoreBtn" id="moreBtnMeat" onclick="addMoreMeat()">More</button></td>
+                </tr>
+            </table>
+            <button id="signUpBtn" onclick="hidePage1b3()">SIGN UP TO ORDER</button>
+
+            <button id="Ordersbtn" onclick="hidePage1b2()">ORDER NOW</button>
+        </section>
+    </section>
+    <center>
+        <section id="secondPage">
+            <div id="logIn-page">
+                <form action="" method="post">
+                    <input type="email" placeholder="E-mail Address" id="email" required><br>
+                    <input type="password" placeholder="Password" id="password" required>
+                    <button type="submit" id="subBtn" class="mutualGreenBtnClass"
+                        onclick="EmailSubmission()">submit</button><br>
+                    <button type="submit" id="logBtn" class="mutualMaroonBtnClass"
+                        onclick="EmailSubmission()">SIGNIN</button>
+                </form>
+
+            </div>
+        </section>
+    </center>
+    <center>
+        <section id="thirdPage">
+            <span><b>Your Order Summary:</b></span>
+            <ul id="OrderSummaryList">
+                <li id="addedLettuce"></li>
+                <li id="addedBacon"></li>
+                <li id="addedCheese"></li>
+                <li id="addedMeat"></li>
+            </ul>
+            <span id="finalPricecalculated"></span><br>
+            <span>Continue to Checkout?</span><br>
+            <div>
+                <button id="CancelBtn" class="mutualMaroonBtnClass" onclick="hidePage23()">CANCEL</button>
+                <button id="ContinueBtn" class="mutualGreenBtnClass" onclick="finalOrderedBurger()">CONTINUE</button>
+            </div>
+
+        </section>
+    </center>
+    <center>
+        <section id="fourthPage">
+            <div id="dataEntryForm">
+                <span><b>Enter your Contact Data</b></span>
+                <form action="" method="post" id="addressForm">
+                    <input type="text" placeholder="Your Name" id="nameId" class="mutualClass" required><br>
+                    <input type="text" placeholder="Street" id="StreetId" class="mutualClass" required><br>
+                    <input type="text" placeholder="Zip Code" id="zipCodeId" class="mutualClass" required><br>
+                    <input type="text" placeholder="Country" class="mutualClass" required><br>
+                    <input type="email" placeholder="E-mail Address" id="email2Id" class="mutualClass" required><br>
+
+
+                    <select name="" id="options" class="mutualClass">
+                        <option value="">Fastest</option>
+                        <option value="">Cheapest</option>
+                    </select>
+                    <button type="submit" id="Orderbtn2" class="mutualGreenBtnClass">ORDER</button>
+
+
+                </form>
+            </div>
+        </section>
+    </center>
+    <!-- <center>
+        <section id="fifthPage">
+
+            <ul id="receiptList">
+                <li  class="Ingredients">Ingredients:</li>
+                <li id="receiptLettuce" class="mutualClassOfReceipt"></li>
+                <li id="receiptBacon" class="mutualClassOfReceipt"></li>
+                <li id="receiptCheese" class="mutualClassOfReceipt"></li>
+                <li id="receiptMeat" class="mutualClassOfReceipt"></li>
+            </ul>
+
+            <span id="finalPriceReceit"><b></b></span>
+        </section>
+    </center> -->
+    <script src="javascript.js"></script>
+
+</body>
+
+</html>
